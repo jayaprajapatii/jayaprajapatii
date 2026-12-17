@@ -47,7 +47,7 @@ I am a developer who enjoys building full-stack applications, backend systems an
 - Built REST APIs, authentication and database integration with Node.js, Express.js, PostgreSQL and Prisma.
 - **Tech Stack:** React, TypeScript, Vite, Node.js, Express.js, PostgreSQL, Prisma
 
- [Scattergories](https://github.com/jayaprajapatii/REPO-NAME): Real-Time Multiplayer Word Game
+ [Scattergories-game](https://github.com/jayaprajapatii/REPO-NAME): Real-Time Multiplayer Word Game
 - A multiplayer word game where players join together and see the game state update live.
 - Used Socket.IO to keep the game state synchronized across all players in real time.
 - **Tech Stack:** React, Node.js, Express.js, Socket.IO
