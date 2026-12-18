@@ -19,6 +19,8 @@ I am a developer who enjoys building full-stack applications, backend systems an
   - [#31304](https://github.com/matplotlib/matplotlib/pull/31304) Fixed restoration of 3D axis limits and box aspect when switching from `equal` back to `auto`
   - [#31497](https://github.com/matplotlib/matplotlib/pull/31497) Improved documentation of interactive SVG hyperlinks in the gallery
   - [#31745](https://github.com/matplotlib/matplotlib/pull/31745) Consolidated redundant top/right tick examples and preserved compatibility with gallery URLs
+- **[SymPy](https://github.com/sympy/sympy)**
+  - [#31733](https://github.com/sympy/sympy/pull/31733) Fixed `ValueError` for negative `n` in `multiset_combinations`
 - **[OpenSSF Darnit](https://github.com/darnitdevorg/darnit)**
   - [#864](https://github.com/darnitdevorg/darnit/pull/864) Fixed `--tags` to reject non-numeric level and severity values
   - [#917](https://github.com/darnitdevorg/darnit/pull/917) Fixed `--include` and `--exclude` to ignore whitespace around control IDs
