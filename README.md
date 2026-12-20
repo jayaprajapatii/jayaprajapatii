@@ -43,18 +43,18 @@ I am a developer who enjoys building full-stack applications, backend systems an
 
 ### Featured Projects
 
- [FoodResQ](https://github.com/jayaprajapatii/REPO-NAME): Surplus Food Donation Platform
+ [FoodResQ](https://github.com/jayaprajapatii/foodresQ): Surplus Food Donation Platform
 - A full-stack platform that connects restaurants and event organizers with NGOs, so surplus food reaches people in need instead of going to waste.
 - Built the frontend with React, TypeScript and Vite.
 - Built REST APIs, authentication and database integration with Node.js, Express.js, PostgreSQL and Prisma.
 - **Tech Stack:** React, TypeScript, Vite, Node.js, Express.js, PostgreSQL, Prisma
 
- [Scattergories-game](https://github.com/jayaprajapatii/REPO-NAME): Real-Time Multiplayer Word Game
+ [Scattergories-game](https://github.com/jayaprajapatii/Scattergories-game): Real-Time Multiplayer Word Game
 - A multiplayer word game where players join together and see the game state update live.
 - Used Socket.IO to keep the game state synchronized across all players in real time.
 - **Tech Stack:** React, Node.js, Express.js, Socket.IO
 
- [BuildSmart](https://github.com/jayaprajapatii/REPO-NAME): AI-Powered Construction Advisor
+ [BuildSmart](https://github.com/jayaprajapatii/BuildSmart): AI-Powered Construction Advisor
 - An LLM-powered construction cost estimator for Indian households, deployed live on Render.
 - Uses the Groq API (LLaMA 3.3 70B) to turn user inputs into cost estimates.
 - Backend built with Python and Flask.
