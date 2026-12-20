@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Jaya Prajapati 👋</h1>
+<h1 align="center">Hi, I'm Jaya Prajapati 👋</h1>
 <p align="center">
   B.Tech @ NIT Goa · Open source contributor · AI/ML · Full-stack developer <br/>
 </p>
