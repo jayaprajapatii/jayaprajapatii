@@ -21,6 +21,8 @@ I am a developer who enjoys building full-stack applications, backend systems an
   - [#31745](https://github.com/matplotlib/matplotlib/pull/31745) Consolidated redundant top/right tick examples and preserved compatibility with gallery URLs
 - **[SymPy](https://github.com/sympy/sympy)**
   - [#31733](https://github.com/sympy/sympy/pull/31733) Fixed `ValueError` for negative `n` in `multiset_combinations`
+- **[Sagemath](https://github.com/sagemath/sage)**
+  - [#43386](https://github.com/sagemath/sage/pull/43386) Fixed IndexedMonoidElement.support() ignoring sorting print options
 - **[OpenSSF Darnit](https://github.com/darnitdevorg/darnit)**
   - [#864](https://github.com/darnitdevorg/darnit/pull/864) Fixed `--tags` to reject non-numeric level and severity values
   - [#917](https://github.com/darnitdevorg/darnit/pull/917) Fixed `--include` and `--exclude` to ignore whitespace around control IDs
